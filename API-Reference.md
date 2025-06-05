@@ -1,6 +1,6 @@
 ## dberta
 
-* open(dbName, schema)
+* [open](dberta.open())
 * eq(z)
 * le(y)
 * lt(y)
