@@ -1,3 +1,3 @@
 #### Syntax
 
-`db.close()`
+`DBCONNECTION.close()`
