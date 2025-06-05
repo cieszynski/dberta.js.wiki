@@ -12,6 +12,12 @@ The name of the database.
 
 A common javascript object with version numbers as keys and objects as values to define the stores and indices in this database. 
 
+#### Return value
+
+A Promise that resolves to a database connection.
+
+#### Exceptions
+
 #### Description
 
 #### Examples
