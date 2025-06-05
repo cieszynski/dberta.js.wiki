@@ -1,3 +1,3 @@
 #### Syntax
 
-`db.delete()`
+`DBCONNECTION.delete()`
