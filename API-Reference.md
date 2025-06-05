@@ -1,13 +1,13 @@
 ## dberta
 
 * [open](dberta.open())
-* eq(z)
-* le(y)
-* lt(y)
-* ge(x)
-* gt(x)
-* between(x, y, bx, by)
-* startsWith(s)
+* [eq](dberta.keyrangefuncs#eq)
+* [le](dberta.keyrangefuncs#le)
+* [lt](dberta.keyrangefuncs#lt)
+* [ge](dberta.keyrangefuncs#ge)
+* [gt](dberta.keyrangefuncs#gt)
+* [between](dberta.keyrangefuncs#between)
+* [startsWith](dberta.keyrangefuncs#startsWith)
 
 ***
 ## db
