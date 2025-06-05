@@ -1,3 +1,3 @@
 #### Syntax
 
-`read(...args)`
+`DBCONNECTION.read(...args)`
