@@ -1,3 +1,3 @@
 #### Syntax
 
-`write(...args)`
+`DBCONNECTION.write(...args)`
