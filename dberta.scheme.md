@@ -56,15 +56,15 @@ If you name a store in different versions the store get deleted and new created 
 ```
 
 `DEFINITION`   
-A string to define the key and possible indices. Keys and indices are separated by commas.
+A string to define the key and possible indices. Keys and indices are separated by commas. Everything before the first comma defines the key, everything after that one or more indices.
 
 The keypath and index names can be prefixed:
 
-`@` the key get autoincremented
+`@` the key get autoincremented.
 
-`!` the index must be unique
+`!` the index must be unique.
 
-`*` the index will add an entry in the index for each array element when the index resolves to an array
+`*` the index will add an entry in the index for each array element when the index resolves to an array.
 
 `name1+name2`   
 To create compound keys or indeces concat the names with a plus sign.
