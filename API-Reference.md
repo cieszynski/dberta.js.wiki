@@ -17,6 +17,7 @@
 * [close()](db.close())
 * [delete()](db.delete())
 * [objectStoreNames](db.properties)
+* [updated](db.properties)
 * [version](db.properties)
 * [name](db.properties)
 

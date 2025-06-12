@@ -4,6 +4,12 @@
 
 `DBCONNECTION.objectStoreNames`
 
+### updated
+
+#### Syntax
+
+`DBCONNECTION.updated`
+
 ### version
 
 #### Syntax

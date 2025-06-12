@@ -22,6 +22,12 @@ A Promise that resolves to a database connection ([db](API-Reference#db)).
 
 #### Exceptions
 
+`AbortError`    
+Version change transaction was aborted in upgradeneeded event handler.
+
+`VersionError`   
+Thrown if the requested version is less than the existing version.
+
 `TypeError`   
 Thrown if the value of version is not a number greater than zero.
 
